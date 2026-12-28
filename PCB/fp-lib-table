@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "waypoint-zero")(type "KiCad")(uri "${KIPRJMOD}/waypoint-zero.pretty")(options "")(descr "Waypoint Zero footprints"))
+)

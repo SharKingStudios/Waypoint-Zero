@@ -1,0 +1,29 @@
+PASS outline 65 x 30 65.000 x 30.000
+PASS 4 holes 2.75 mm 
+PASS 40 header pads on the Pi grid 
+PASS pin 1 square 
+PASS USB-C at X 41.4 / 54.0 
+PASS module power pins 
+PASS nine fixed pins 
+PASS 19 other signals on distinct free GPIOs spare: [1, 35]
+PASS 28 signals 
+PASS power pins 
+PASS BCM names at Pi positions 
+PASS header nets touch only J1, U1, TX/RX test pads and the I2C pull-ups 
+PASS 2.2k I2C pull-ups to 3V3 
+PASS green LED on IO3 near the Pi's LED (59.9, 22.9) 1.12 mm away
+PASS vias per header signal <= 2 total 21 on 28 nets (2 are test pad taps)
+PASS USB skew < 0.15 mm, two vias per line D+ 41.12 mm, D- 41.12 mm in total
+PASS solid GND opposite the USB pair, except at its own vias 722/882 sample points, gaps only at [(13, 12), (14, 11), (14, 12), (14, 13), (23, 23), (24, 22), (24, 23)]
+PASS whole module inside the outline X 6.50-21.90, Y 9.50-30.00
+PASS antenna strip clear of copper (H3 ring aside) nearest copper beside the antenna is 14.68 mm to the right
+PASS all SMD parts on top 
+PASS track widths min 0.20
+PASS silk lines >= 0.15, text >= 0.8 
+PASS BOM matches the parts list 
+PASS CPL covers every BOM part 34
+PASS pin legend: ESP32 GPIO beside every header pad 
+PASS no via holes through silkscreen text 
+PASS no trademark text 
+
+ALL PASS

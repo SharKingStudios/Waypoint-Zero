@@ -1,0 +1,26 @@
+** Drc report for waypoint-zero.kicad_pcb **
+** Created on 2026-12-27T19:01:00 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 3 DRC violations **
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(133.6000 mm, 107.4000 mm): Footprint G***
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(102.4000 mm, 92.0000 mm): Footprint G***
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(139.8641 mm, 91.9587 mm): Footprint G***
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
